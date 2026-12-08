@@ -93,7 +93,7 @@
       </p>
       <p>
         <strong class="text-slate-700">Evolução mensal da TIR:</strong>
-        série de jan/26 a set/26 das operadoras de grande porte — Autogestão, conforme anexo de acompanhamento.
+        série de jan/26 a out/26 das operadoras de grande porte — Autogestão, conforme anexo de acompanhamento.
       </p>
       <p>Dados extraídos das planilhas oficiais de acompanhamento de operadoras de grande porte — Autogestão e Regional GO.</p>
     </div>
@@ -127,10 +127,10 @@ const IGR_IPASGO_MENSAL = {
   serie:  [15.46, 14.81, 18.93, 14.18, 17.90, 14.89, 23.43, 20.94, 25.19, 26.08]
 };
 
-/* Evolução da TIR — Autogestão Grande Porte (jan a set/26) — conforme anexo */
+/* Evolução da TIR — Autogestão Grande Porte (jan a out/26) — conforme anexo */
 const TIR_AUTOGESTAO_MENSAL = {
-  labels: ['jan/26','fev/26','mar/26','abr/26','mai/26','jun/26','jul/26','ago/26','set/26'],
-  serie:  [76.1, 90.5, 81.3, 80.0, 88.1, 83.3, 86.4, 86.3, 87.9]
+  labels: ['jan/26','fev/26','mar/26','abr/26','mai/26','jun/26','jul/26','ago/26','set/26','out/26'],
+  serie:  [76.1, 90.5, 81.3, 80.0, 88.1, 83.3, 86.4, 86.3, 87.9, 88.4]
 };
 
 const COLS_IGR = ['Operadora', 'Numerador', 'IGR', 'Posição entre as OPs do mesmo porte', 'Posição Geral Setor'];
@@ -175,12 +175,11 @@ const SECTIONS = [
     pctCols: [2],
     posCols: [3, 4],
     linhas: [
-      ['GEAP',                     912, 226.13, 1, 4],
-      ['CASSI',                    358,  68.07, 5, 12],
-      ['POSTAL SAÚDE',             210, 117.51, 2, 7],
-      ['PETROBRAS DE SAÚDE - APS',  99,  38.54, 7, 27],
-      ['IPASGO Saúde',             147,  26.08, 9, 35],
-      ['ASSEFAZ',                  110, 106.70, 3, 8]
+      ['GEAP',                     1019, 243.39, 1, 3],
+      ['CASSI',                    388,  73.98, 5, 13],
+      ['POSTAL SAÚDE',             204, 114.72, 2, 5],
+      ['IPASGO Saúde',             174,  30.87, 8, 32],
+      ['ASSEFAZ',                  96,  92.48, 4, 8]
     ],
     kpis: [
       { label: 'IGR IPASGO · out/26',  value: '26,08%', hint: 'Última competência', tom: 'negativo' },
@@ -214,16 +213,16 @@ const SECTIONS = [
     pctCols: [2],
     posCols: [3, 4],
     linhas: [
-      ['UNIMED CNU',      38,  43.87, 16, 27],
-      ['GEAP',            16, 203.20,  3, 11],
-      ['POSTAL SAÚDE',     5,  87.61, 10, 19],
-      ['UNIMED GOIÂNIA', 223,  60.34, 13, 23],
-      ['IPASGO SAÚDE',   142,  25.48, 18, 30]
+      ['UNIMED CNU',      53,  61.34, 20, 32],
+      ['GEAP',            15, 191.60, 11, 21],
+      ['POSTAL SAÚDE',     8, 140.94, 15, 25],
+      ['UNIMED GOIÂNIA', 190,  51.34, 21, 33],
+      ['IPASGO SAÚDE',   169,  30.32, 24, 38]
     ],
     kpis: [
-      { label: 'Mediana IGR',           value: '60,34%', hint: '5 operadoras analisadas', tom: 'neutro' },
-      { label: 'Menor IGR (melhor)',    value: '25,48%', hint: 'IPASGO Saúde', tom: 'positivo' },
-      { label: 'Maior IGR (pior)',      value: '203,20%', hint: 'GEAP', tom: 'negativo' },
+      { label: 'Mediana IGR',           value: '61,34%', hint: '5 operadoras analisadas', tom: 'neutro' },
+      { label: 'Menor IGR (melhor)',    value: '30,32%', hint: 'IPASGO Saúde', tom: 'positivo' },
+      { label: 'Maior IGR (pior)',      value: '191,60%', hint: 'GEAP', tom: 'negativo' },
       { label: 'Operadoras analisadas', value: '5',      hint: 'Grande porte · GO', tom: 'neutro' }
     ]
   },
@@ -253,7 +252,7 @@ const SECTIONS = [
         label: 'TIR Autogestão',
         labels: TIR_AUTOGESTAO_MENSAL.labels,
         serie: TIR_AUTOGESTAO_MENSAL.serie,
-        nota: 'Eixo X: meses de competência (jan/26 a set/26) · Linha vermelha tracejada: mediana do período · Série de TIR da Autogestão de grande porte, conforme anexo de acompanhamento.',
+        nota: 'Eixo X: meses de competência (jan/26 a out/26) · Linha vermelha tracejada: mediana do período · Série de TIR da Autogestão de grande porte, conforme anexo de acompanhamento.',
         altura: 'h-72 sm:h-80'
       }
     ],
@@ -262,17 +261,17 @@ const SECTIONS = [
     pctCols: [3],
     posCols: [4, 5],
     linhas: [
-      ['GEAP',                     590, 689, 85.60, 3, 8],
-      ['CASSI',                    241, 328, 73.50, 10, 21],
-      ['POSTAL SAÚDE',             137, 191, 71.70, 11, 23],
-      ['PETROBRAS DE SAÚDE - APS',  73,  89, 82.00, 4, 10],
-      ['IPASGO Saúde',             123, 140, 87.90, 4, 10]
+      ['GEAP',                     746, 884, 84.40, 4, 6],
+      ['CASSI',                    263, 344, 76.50, 10, 18],
+      ['POSTAL SAÚDE',             151, 197, 76.60, 9, 17],
+      ['ASSEFAZ',                   87, 109, 79.80, 7, 14],
+      ['IPASGO Saúde',             129, 146, 88.40, 3, 5]
     ],
     kpis: [
-      { label: 'Mediana TIR',           value: '82,00%', hint: '5 operadoras analisadas', tom: 'neutro' },
-      { label: 'Melhor posição porte',  value: '3º',     hint: 'GEAP', tom: 'positivo' },
-      { label: 'Melhor posição setor',  value: '8º',     hint: 'GEAP', tom: 'neutro' },
-      { label: 'Maior TIR',             value: '87,90%', hint: 'IPASGO Saúde', tom: 'neutro' }
+      { label: 'Mediana TIR',           value: '79,80%', hint: '5 operadoras analisadas', tom: 'neutro' },
+      { label: 'Melhor posição porte',  value: '3º',     hint: 'IPASGO Saúde', tom: 'positivo' },
+      { label: 'Melhor posição setor',  value: '5º',     hint: 'IPASGO Saúde', tom: 'neutro' },
+      { label: 'Maior TIR',             value: '88,40%', hint: 'IPASGO Saúde', tom: 'neutro' }
     ]
   },
 
@@ -300,17 +299,17 @@ const SECTIONS = [
     pctCols: [3],
     posCols: [4, 5],
     linhas: [
-      ['UNIMED CNU',     24,  32, 75.0, 5, 7],
-      ['GEAP',            8,   8, 100.0, 1, 1],
-      ['POSTAL SAÚDE',    2,   3, 66.7, 6, 8],
-      ['UNIMED GOIÂNIA', 152, 185, 82.2, 3, 4],
-      ['IPASGO SAÚDE',   117, 133, 88.0, 2, 3]
+      ['UNIMED CNU',     29,  37, 78.0, 5, 7],
+      ['GEAP',           11,  16, 69.0, 6, 9],
+      ['POSTAL SAÚDE',    3,   5, 60.0, 7, 10],
+      ['UNIMED GOIÂNIA', 187, 222, 84.2, 3, 3],
+      ['IPASGO SAÚDE',   127, 141, 90.0, 2, 2]
     ],
     kpis: [
-      { label: 'Mediana TIR',           value: '82,2%',  hint: '5 operadoras analisadas', tom: 'neutro' },
-      { label: 'Melhor posição porte',  value: '1º',     hint: 'GEAP', tom: 'positivo' },
-      { label: 'Melhor posição setor',  value: '1º',     hint: 'GEAP', tom: 'neutro' },
-      { label: 'Maior TIR',             value: '100,0%', hint: 'GEAP', tom: 'neutro' }
+      { label: 'Mediana TIR',           value: '78,0%',  hint: '5 operadoras analisadas', tom: 'neutro' },
+      { label: 'Melhor posição porte',  value: '2º',     hint: 'IPASGO SAÚDE', tom: 'positivo' },
+      { label: 'Melhor posição setor',  value: '2º',     hint: 'IPASGO SAÚDE', tom: 'neutro' },
+      { label: 'Maior TIR',             value: '90,0%',  hint: 'IPASGO SAÚDE', tom: 'neutro' }
     ]
   }
 ];
